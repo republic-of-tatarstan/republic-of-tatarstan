@@ -1,4 +1,4 @@
-## Hi there 👋
+татарстан алга
 
 <!--
 **republic-of-tatarstan/republic-of-tatarstan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
